@@ -1,0 +1,14 @@
+ContaBancaria
+-----------------------------
+- titular : str
+- numero : int
+- saldo : float
+-----------------------------
++ ContaBancaria(titular, numero)
++ get_titular() : str
++ get_numero() : int
++ get_saldo() : float
++ set_titular(t) : void
++ set_numero(n) : void
++ depositar(valor) : void
++ sacar(valor) : void

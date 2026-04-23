@@ -1,0 +1,14 @@
+EntradaCinema
+---------------------------------
+- dia : str
+- horario : int
+- meia : bool
+---------------------------------
++ EntradaCinema(dia, horario, meia)
++ get_dia() : str
++ get_horario() : int
++ get_meia() : bool
++ set_dia(d) : void
++ set_horario(h) : void
++ set_meia(m) : void
++ calcular_valor() : double
